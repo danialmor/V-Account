@@ -1,0 +1,21 @@
+/* VX-135/138 "terminal" type (Danial's reference video): bold monospace + Vazirmatn, blue / lavender / mint headings,
+   decode effect. Backgrounds always come from the site theme (light, dark or any theme).
+   .vxtype = type only (AI answers, AI screen) · .vxterm = type + a normal site card frame (Mine) */
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/latin-500.css');
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/latin-800.css');
+:root{--tm-font:'JetBrains Mono','Vazirmatn','Vazir',ui-monospace,Menlo,Consolas,monospace;--tm-mint:#0e7a52;--tm-blue:#2160c4;--tm-lav:#6b45d6;--tm-dim:color-mix(in srgb,var(--ink,#111) 55%,transparent)}
+html[data-theme=dark]{--tm-mint:#8fe3b8;--tm-blue:#74a9f6;--tm-lav:#b79cf6}
+.vxtype,.vxterm{font-family:var(--tm-font)!important}
+.vxtype h1,.vxtype h2,.vxtype h3,.vxtype h4,.vxterm h1,.vxterm h2,.vxterm h3,.vxterm h4,.vxtype .aismh{font-family:var(--tm-font)!important;font-weight:800!important;letter-spacing:.01em;color:var(--tm-blue)!important}
+.vxtype h2,.vxterm h2,.vxtype .aismh{color:var(--tm-lav)!important}
+.vxtype h3,.vxterm h3,.vxtype h4,.vxterm h4{color:var(--tm-mint)!important}
+.vxtype b,.vxtype strong,.vxterm b,.vxterm strong{color:var(--tm-mint);font-weight:800}
+.vxtype .big,.vxtype .ggv,.vxtype .kp b{font-family:var(--tm-font)!important}
+.vxterm{position:relative;background:var(--glass2,var(--glass))!important;border:1px solid var(--line)!important;border-radius:22px!important;color:inherit}
+.vxterm::before,.vxterm::after{content:"";position:absolute;width:14px;height:14px;pointer-events:none;border:0 solid var(--tm-dim);opacity:.6}
+.vxterm::before{top:10px;inset-inline-start:10px;border-width:1.5px 0 0 1.5px}.vxterm::after{bottom:10px;inset-inline-end:10px;border-width:0 1.5px 1.5px 0}
+.vxterm>h2:first-child{font-size:clamp(24px,3vw,38px)!important;margin:0 0 8px!important}
+.vxterm .mineit{border-radius:14px!important}
+.vxterm textarea{font-family:var(--tm-font)!important}
+.minesw{font:700 12px/1 var(--tm-font);padding:7px 11px;border-radius:999px;border:1.5px solid var(--tm-lav);background:transparent;color:var(--tm-lav);cursor:pointer;white-space:nowrap}
+.minesw.on{background:var(--tm-lav);color:#fff;box-shadow:0 0 0 3px color-mix(in srgb,var(--tm-lav) 25%,transparent),0 0 18px color-mix(in srgb,var(--tm-lav) 45%,transparent)}

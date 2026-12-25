@@ -1,0 +1,462 @@
+{
+  "source_commit": "b7ec9d289736a72677159f7c758a7ea616053bbd",
+  "files": [
+    {
+      "path": "admin/PLATFORM.md",
+      "bytes": 1051,
+      "blob_sha": "8131f86606213d79baab12a4d331faa7dba02fec"
+    },
+    {
+      "path": "admin/aipro.js",
+      "bytes": 33205,
+      "blob_sha": "5edb3eabfb165ee59dd12237a7cd66ff5f387feb"
+    },
+    {
+      "path": "admin/aiq.js",
+      "bytes": 9226,
+      "blob_sha": "87749bc87c8712f01bee430436fda5f748cfb683"
+    },
+    {
+      "path": "admin/aiset.js",
+      "bytes": 9892,
+      "blob_sha": "a06347d99be8e5c236c000ba10c78dc3eaab9776"
+    },
+    {
+      "path": "admin/billing.js",
+      "bytes": 25918,
+      "blob_sha": "dc84720e7c73d158f1a8b0dc89acd9f83fe8df08"
+    },
+    {
+      "path": "admin/branding/dark.svg",
+      "bytes": 839,
+      "blob_sha": "537a1fd5a7a2ae461d449ff0fd0de4e92db295bd"
+    },
+    {
+      "path": "admin/branding/fallback.svg",
+      "bytes": 933,
+      "blob_sha": "7dcf7184b6c2f9b5cb7b26f8a77b1c94910411a6"
+    },
+    {
+      "path": "admin/branding/icon-180.png",
+      "bytes": 6739,
+      "blob_sha": "9db6f7ce785cb4e322997163ed2c14ff8b43f74a"
+    },
+    {
+      "path": "admin/branding/icon-192.png",
+      "bytes": 6747,
+      "blob_sha": "770b75f2c7689757a2a477684f33d3e4c3963beb"
+    },
+    {
+      "path": "admin/branding/icon-512.png",
+      "bytes": 25857,
+      "blob_sha": "75adeca07df4bb12e86a5bd008e85b5f99553ef4"
+    },
+    {
+      "path": "admin/branding/light.svg",
+      "bytes": 839,
+      "blob_sha": "0ceb6b6c334d5758863fcc22a6c76e3e25113f8c"
+    },
+    {
+      "path": "admin/eco.js",
+      "bytes": 14522,
+      "blob_sha": "a4d18ae3eaa7de421e02d0d0ede2a7b681b1a44c"
+    },
+    {
+      "path": "admin/extras.js",
+      "bytes": 42701,
+      "blob_sha": "a7c20775621b1948540ff4b5641812831f7c22e7"
+    },
+    {
+      "path": "admin/filemap.js",
+      "bytes": 7412,
+      "blob_sha": "bb91572417ff8e772322bdcd1cc499bb52f0f925"
+    },
+    {
+      "path": "admin/freetier.js",
+      "bytes": 5859,
+      "blob_sha": "b4636ca2b31be0dc493144d7fd6db3bbe86b5888"
+    },
+    {
+      "path": "admin/fx.js",
+      "bytes": 2818,
+      "blob_sha": "c944789b07f38de3f520919630d49a1b719cfa2a"
+    },
+    {
+      "path": "admin/github.js",
+      "bytes": 11930,
+      "blob_sha": "82ae25b8c3517cfc7bc5b7ea4fcccce5c8d7cafb"
+    },
+    {
+      "path": "admin/i18n-en.js",
+      "bytes": 159536,
+      "blob_sha": "b578712a6dc96412b892d6a2618cf2f7cbe1ba4d"
+    },
+    {
+      "path": "admin/index.html",
+      "bytes": 73933,
+      "blob_sha": "b54fcadb76e364b801e1ea4b3366a44ae7121c7e"
+    },
+    {
+      "path": "admin/lib/TAILADMIN.LICENSE",
+      "bytes": 1066,
+      "blob_sha": "cb92d4176b21b0594e5a6caf94d79340505e3d33"
+    },
+    {
+      "path": "admin/lib/drawflow.LICENSE",
+      "bytes": 1067,
+      "blob_sha": "93d09300d2bb5ac6a2e0ef3fa06f8030cbe805e9"
+    },
+    {
+      "path": "admin/lib/drawflow.min.css",
+      "bytes": 1910,
+      "blob_sha": "c9c94424895ac3056d1438ad4dd012fb95368ec9"
+    },
+    {
+      "path": "admin/lib/drawflow.min.js",
+      "bytes": 46292,
+      "blob_sha": "c121b28104fbe63b88b4ffd09b8e80415013af18"
+    },
+    {
+      "path": "admin/manifest.webmanifest",
+      "bytes": 569,
+      "blob_sha": "9e3b16958316ce2f6b9c6ece204d7036b68e9633"
+    },
+    {
+      "path": "admin/monitor.js",
+      "bytes": 17575,
+      "blob_sha": "47bc7384d773f396f1571ac063163d211a39499d"
+    },
+    {
+      "path": "admin/panel.css",
+      "bytes": 19877,
+      "blob_sha": "a645a6a43f04f1b9605c4bc54bebbf66cb6582d9"
+    },
+    {
+      "path": "admin/people.js",
+      "bytes": 13064,
+      "blob_sha": "fccb2367ec911782785d6387ae261b8a996c8f1e"
+    },
+    {
+      "path": "admin/platforms.js",
+      "bytes": 18186,
+      "blob_sha": "b1927b2e694b0dd5c5b91084e92a9726acb36e81"
+    },
+    {
+      "path": "admin/scores.js",
+      "bytes": 6495,
+      "blob_sha": "06537bbfeb2e13ad89f30bce1fc37e4a19ce7aa0"
+    },
+    {
+      "path": "admin/shell.js",
+      "bytes": 7814,
+      "blob_sha": "0812558f8db205cdf111ed9ba513e854a2a0629e"
+    },
+    {
+      "path": "admin/sim.js",
+      "bytes": 8747,
+      "blob_sha": "016a438edce8b36c1937fb5fee429d2797b70e92"
+    },
+    {
+      "path": "admin/sitemap.js",
+      "bytes": 27453,
+      "blob_sha": "3c04ff6d4534be8aed787864f7a3a3573c19f6f5"
+    },
+    {
+      "path": "admin/ui/2027-adminkit.css",
+      "bytes": 4128,
+      "blob_sha": "f1676b5bb410e3c9203873be5aa6f6520dc17904"
+    },
+    {
+      "path": "admin/ui/current.js",
+      "bytes": 950,
+      "blob_sha": "f7f8838f9f97d74d6e5c54de401064d802a6ede6"
+    },
+    {
+      "path": "assets/tsuba-emblem.svg",
+      "bytes": 16210,
+      "blob_sha": "d4c2a69861a2f4ec2a47ac3e8e088c6e4cad798c"
+    },
+    {
+      "path": "assets/vertex-logo.png",
+      "bytes": 67746,
+      "blob_sha": "79110d3546ec29b0cf58005baca9fcd4af8441b3"
+    },
+    {
+      "path": "assets/vertex-logo.svg",
+      "bytes": 1349,
+      "blob_sha": "bbd670b19c46d074c919929053eef44d920b6d4f"
+    },
+    {
+      "path": "assets/vertex-mark.png",
+      "bytes": 29468,
+      "blob_sha": "574cb10fdfe208a5412b1d1532e27cd186467e63"
+    },
+    {
+      "path": "assets/vertex-mark.svg",
+      "bytes": 1148,
+      "blob_sha": "d268ead1f98c9c5242b61612f74c749652cdb4cc"
+    },
+    {
+      "path": "shared/about.js",
+      "bytes": 7443,
+      "blob_sha": "38c94a051e81802e786843d39f1e0bdfbc04a350"
+    },
+    {
+      "path": "shared/admin-icon.js",
+      "bytes": 5157,
+      "blob_sha": "f17603a8aa804bf8cf40fe2dbf37db73dce34942"
+    },
+    {
+      "path": "shared/ai-icon.js",
+      "bytes": 5386,
+      "blob_sha": "63cde8770e324ef79c4508dd895c9ceb507b556e"
+    },
+    {
+      "path": "shared/ai/README.md",
+      "bytes": 3609,
+      "blob_sha": "8b9a03e7ba27aabe915455909306726bd197fa36"
+    },
+    {
+      "path": "shared/ai/ai.js",
+      "bytes": 147957,
+      "blob_sha": "aa44452ea0c0ff3a0e2c37007938d34da800f99b"
+    },
+    {
+      "path": "shared/ai/freetier-core.js",
+      "bytes": 4674,
+      "blob_sha": "c9cd5bfb8ecbbaa7d01ce37f76a2389496d43453"
+    },
+    {
+      "path": "shared/ai/stt.js",
+      "bytes": 1834,
+      "blob_sha": "762cc3e19375a80d45f97bf401be18b89476695e"
+    },
+    {
+      "path": "shared/ai/tabs.js",
+      "bytes": 22879,
+      "blob_sha": "19f405c3f8a26567a81d3e626e8071d590d4e056"
+    },
+    {
+      "path": "shared/ai/term.css",
+      "bytes": 2363,
+      "blob_sha": "7a12d06a888ecc41b61a718451a2d3f413aaf299"
+    },
+    {
+      "path": "shared/ai/worker.js",
+      "bytes": 3620,
+      "blob_sha": "2362bee50be3a621d8edb9951231e9950ad4aa40"
+    },
+    {
+      "path": "shared/auth.js",
+      "bytes": 19354,
+      "blob_sha": "bc53db7d73d8735d5df36ac59a21f2f74728cfc5"
+    },
+    {
+      "path": "shared/avatar.js",
+      "bytes": 2902,
+      "blob_sha": "1e0d7b733a9d0f69e4640085dced359c5e4426c2"
+    },
+    {
+      "path": "shared/brand.js",
+      "bytes": 13125,
+      "blob_sha": "1a0f031efabe6e2818e9978bb583bd2891c0ad9c"
+    },
+    {
+      "path": "shared/cal.js",
+      "bytes": 9351,
+      "blob_sha": "e6ad1201ea303af61068aa1aaed9cdcf8b7628d4"
+    },
+    {
+      "path": "shared/cloud.js",
+      "bytes": 6419,
+      "blob_sha": "3703e003ef22af0bfddd982cccb6bc409abd083e"
+    },
+    {
+      "path": "shared/delguard.js",
+      "bytes": 3968,
+      "blob_sha": "1783676af882bd487a0983a9965d8aa457a4416d"
+    },
+    {
+      "path": "shared/demo.js",
+      "bytes": 54541,
+      "blob_sha": "8927a70d7a564f740387b41df524c6f22268e76c"
+    },
+    {
+      "path": "shared/dialog.js",
+      "bytes": 7851,
+      "blob_sha": "ff21c87efe4759c4cb0993c2d0e4b7ce649ba033"
+    },
+    {
+      "path": "shared/files-icon.js",
+      "bytes": 4536,
+      "blob_sha": "e7c9d26cf963f4bff0b5dda1d963774dd9c83785"
+    },
+    {
+      "path": "shared/home-config.json",
+      "bytes": 105,
+      "blob_sha": "f2fa9bba4969bece1058a5b08c29f5020173690c"
+    },
+    {
+      "path": "shared/latin-digits.js",
+      "bytes": 2352,
+      "blob_sha": "67aab7972931a010797170eda435edb8dab4f6e5"
+    },
+    {
+      "path": "shared/mail-icon.js",
+      "bytes": 4598,
+      "blob_sha": "7a73cac6c7fa5547c273bac6395e89dfa69dea38"
+    },
+    {
+      "path": "shared/messenger-icon.js",
+      "bytes": 4610,
+      "blob_sha": "be5fc6ae5493544b1975e426d22f66d4664e023a"
+    },
+    {
+      "path": "shared/msgbtn.js",
+      "bytes": 1715,
+      "blob_sha": "a2f1af07f214f9c281d18817f00c25f807136aaf"
+    },
+    {
+      "path": "shared/notify.js",
+      "bytes": 4854,
+      "blob_sha": "16cfdf61ff9f43f9763b4b324dedf6faa673bc5d"
+    },
+    {
+      "path": "shared/numbered-identity.js",
+      "bytes": 1548,
+      "blob_sha": "d1483b65bb685639fddd75f7fdf5ebb26f56c66c"
+    },
+    {
+      "path": "shared/policy.json",
+      "bytes": 1720,
+      "blob_sha": "1c161fda99e71b1e2135fe26cd6239ce276a9052"
+    },
+    {
+      "path": "shared/prefs.js",
+      "bytes": 3399,
+      "blob_sha": "ebde0271f8a8ed33e570ea5d9159041b07e5d405"
+    },
+    {
+      "path": "shared/profile.js",
+      "bytes": 12706,
+      "blob_sha": "861236168ec6ec9e7c3ceb0833094c3b9ad85b75"
+    },
+    {
+      "path": "shared/project-icon.js",
+      "bytes": 5316,
+      "blob_sha": "9a634dfd009e300447398ee5476cb02cc56f573e"
+    },
+    {
+      "path": "shared/project-registry.js",
+      "bytes": 24196,
+      "blob_sha": "d0f5ebcbd77d46059a5647c2425d4b6130ad3b5f"
+    },
+    {
+      "path": "shared/pwa.js",
+      "bytes": 1111,
+      "blob_sha": "455e2f56f66a67a4310782c3b5f75252886bdd4d"
+    },
+    {
+      "path": "shared/pwa/favicon-64.png",
+      "bytes": 4082,
+      "blob_sha": "6b6412e8920bb66264106150b76a89f0d9b7d570"
+    },
+    {
+      "path": "shared/pwa/icon-180.png",
+      "bytes": 14174,
+      "blob_sha": "3b2e12b8969eca7a225ab62f3daa5b08a2d78777"
+    },
+    {
+      "path": "shared/pwa/icon-192.png",
+      "bytes": 15300,
+      "blob_sha": "fa537dbfa21ec0172903f9dd2e87cd15bb3905e7"
+    },
+    {
+      "path": "shared/pwa/icon-512.png",
+      "bytes": 70153,
+      "blob_sha": "0f1d3d1efdc4aa4e7ed6b4580a4ee2ba284a1721"
+    },
+    {
+      "path": "shared/pwa/icon-maskable-512.png",
+      "bytes": 49992,
+      "blob_sha": "f612322b84f91bd064fa8da1b3cb4a8c0d035d12"
+    },
+    {
+      "path": "shared/pwa/vertex-logo.png",
+      "bytes": 91287,
+      "blob_sha": "3c3081818091bca7cfd46d98faf0e69487d8dc8b"
+    },
+    {
+      "path": "shared/releases.json",
+      "bytes": 191368,
+      "blob_sha": "08c8ce526b9a4b6a50d29b18213fc594bbfb20df"
+    },
+    {
+      "path": "shared/sdk.js",
+      "bytes": 13561,
+      "blob_sha": "4426eb19b2cc7524cd0b898882f2ecb2a5435308"
+    },
+    {
+      "path": "shared/theme/adapter.css",
+      "bytes": 2875,
+      "blob_sha": "44c72d9847eda0fffa37418cafdf764dc647641c"
+    },
+    {
+      "path": "shared/theme/bridge.js",
+      "bytes": 3416,
+      "blob_sha": "e69f3f7108007125f319297eead7e29603ff367f"
+    },
+    {
+      "path": "shared/theme/card.js",
+      "bytes": 4741,
+      "blob_sha": "1b73da3fd706d542f4e04b45f17aeeee7bd16aeb"
+    },
+    {
+      "path": "shared/track.js",
+      "bytes": 939,
+      "blob_sha": "5cef78e3917dc958f8196db4c842046660a8cd2c"
+    },
+    {
+      "path": "shared/trading-icon.js",
+      "bytes": 4615,
+      "blob_sha": "ccc185d9767e4357d1c0dcaf950ed42cefead248"
+    },
+    {
+      "path": "shared/ui-btn.css",
+      "bytes": 2932,
+      "blob_sha": "459fdac2c4be33fccc1a1ee56bc0c3d37a380d22"
+    },
+    {
+      "path": "shared/vault.js",
+      "bytes": 6088,
+      "blob_sha": "e0dee4b94458e30f4cdb1e90c09206732b0dbca9"
+    },
+    {
+      "path": "shared/vxdock.js",
+      "bytes": 8201,
+      "blob_sha": "1df2ebf979731b5136729acecf90459f991a80f6"
+    },
+    {
+      "path": "translator/PLATFORM.md",
+      "bytes": 5091,
+      "blob_sha": "05098db23dac44651c9dacf0ee5412516eeaed88"
+    },
+    {
+      "path": "translator/engine.js",
+      "bytes": 20590,
+      "blob_sha": "9ace0f96fb3352f70fa9e5b7f31a8043c35da237"
+    },
+    {
+      "path": "translator/index.html",
+      "bytes": 20430,
+      "blob_sha": "bb0a262119ee2df0b12cc905eadd42a8746bb88c"
+    },
+    {
+      "path": "translator/mt.js",
+      "bytes": 5851,
+      "blob_sha": "2728a5b5b568f2b1cbc89185f022108963dbaecd"
+    }
+  ],
+  "errors": [],
+  "excluded": "No production data, config, credentials, deployment or AI model binaries. Model runtimes and weights remain owned by the independent AI service; live Hub remains authoritative."
+}
